@@ -1,0 +1,12 @@
+Bob 20
+John 60
+Alice 30
+Clementine 15
+Jane 20
+Cash 100
+Old 100
+Master 333
+Robert 100
+Tom 10
+XYZ 15
+nata 50
